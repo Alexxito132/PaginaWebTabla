@@ -1,0 +1,70 @@
+
+.tabla {
+  width: 100%;
+  height: 100%;
+}
+
+body{
+    background-image: url(background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.titulo{
+    height: 80px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 32px;
+    color: black;
+    background-color: #A0C878;
+}
+
+.fila1{
+    height: 250px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    text-align:justify;
+    width: 33.33%;
+    padding: 15px;
+    background-color: #FFFDF6;
+}
+
+.fila2{
+    height: 250px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    text-align:justify;
+    width: 50%;
+    padding: 15px;
+    background-color: #FAF6E9;
+}
+
+.subtitulo{
+    height: 80px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 32px;
+    color: #FAF6E9;
+    background-color: #A0C878;
+}
+
+.fila3{
+    height: 150px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    width: 25%;
+    padding: 15px;
+    background-color: #FFFDF6;
+    text-align: justify;
+}
+
+.texto-centro{
+    text-align: center;
+}
+
+.imagen-centro {
+  text-align: center;   
+  margin-top: 10px;     
+}
+
+h3 {
+    color: #8ab95c;
+}

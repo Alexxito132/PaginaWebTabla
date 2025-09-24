@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas en HTML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <table border="1" class="tabla">
+        <thead>
+            <tr>
+                <th class="titulo" colspan="4">Tabla Periodica de los Elementos Quimicos</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="fila1">
+                    <h3>¿Qué es?</h3>
+                    <p>
+                        La tabla periódica es una organización de los 118 elementos químicos conocidos,
+                        ordenados según su número atómico (cantidad de protones en el núcleo), su configuración
+                        electrónica y sus propiedades químicas. Este ordenamiento permite observar tendencias
+                        periódicas: elementos en la misma columna (grupo) se comportan de manera similar.
+                    </p>
+                    <div class="imagen-centro">
+                        <img src="TablaPeriodica.png" alt="Imagen ilustrativa de la tabla periódica" width="400px">
+                    </div>
+                </td>
+                <td class="fila1">
+                    <h3>Estructura</h3>
+                    <p>La tabla tiene siete filas llamadas períodos y dieciocho columnas llamadas grupos. Los elementos
+                        de un mismo grupo se parecen mucho entre sí: por ejemplo, todos los del grupo 1 son metales muy
+                        reactivos, mientras que los del grupo 18 son gases nobles, prácticamente inertes. Además, la
+                        tabla se divide en bloques según el tipo de orbital donde terminan los electrones: el bloque s,
+                        el p, el d y el f. Esta organización refleja directamente la estructura interna de los átomos.
+                    </p>
+                </td>
+                <td class="fila1" colspan="2">
+                    <h3 class="texto-centro">Fue creada por Dmitri Mendeléyev en 1869</h3>
+                    <div class="imagen-centro">
+                        <img width="300px" src="dmitri-mendeleev-retrato.jpg" alt="Retrato de Dmitri Mendeléyev">
+                    </div>
+                </td>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="fila2" colspan="2">
+                    <h3>Familias de la tabla periódica</h3>
+                    <div style="display: flex; align-items: flex-start; gap: 15px;">
+
+                        <div style="flex: 1;">
+                            <p>
+                                Los elementos se agrupan en familias o grupos que comparten propiedades químicas
+                                y físicas. Cada familia tiene características únicas que permiten identificar
+                                rápidamente cómo reaccionan sus elementos.
+                            </p>
+                            <ul>
+                                <li>Metales alcalinos: muy reactivos con el agua.</li>
+                                <li>Alcalinotérreos: presentes en minerales y huesos.</li>
+                                <li>Halógenos: forman sales al combinarse con metales.</li>
+                                <li>Gases nobles: estables e inertes químicamente.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <img src="familias-tabla-periodica.jpg" alt="Familias de la tabla periódica" width="350px">
+                        </div>
+                    </div>
+
+                </td>
+                <td class="fila2" colspan="2">
+<h3>Historia de la tabla periódica</h3>
+    <ol>
+      <li>1869 – Dmitri Mendeléyev: organiza los elementos por masa atómica y deja huecos prediciendo elementos aún no descubiertos.</li>
+      <li>1913 – Henry Moseley: propone ordenarlos por número atómico, corrigiendo inconsistencias y dando forma a la tabla moderna.</li>
+      <li>Siglo XX: se descubren elementos sintéticos y se amplía la tabla con los bloques d y f.</li>
+      <li>2016: se añaden oficialmente los elementos Nihonio (Nh), Moscovio (Mc), Tenesino (Ts) y Oganesón (Og), completando la séptima fila.</li>
+    </ol>
+
+
+                </td>
+            </tr>
+            <tr>
+                <th class="subtitulo" colspan="4">Más Información sobre la tabla periodica</th>
+            </tr>
+            <tr>
+                <td class="fila3">
+                    <h3>Ejemplos de usos:</h3>
+                    <ul>
+                        <li>Silicio (Si): base de la electrónica y los microchips.</li>
+                        <li>Hierro (Fe) y Aluminio (Al): construcción y transporte.</li>
+                        <li>Oxígeno (O) y Nitrógeno (N): vitales para la vida.</li>
+                        <li>Uranio (U): energía nuclear.</li>
+                        <li>Lantánidos: usados en imanes, pantallas y energías renovables.</li>
+                    </ul>
+
+                </td>
+                <td class="fila3">
+                    <h3>Propiedades periódicas</h3>
+
+                    <p>
+      El radio atómico aumenta hacia abajo y disminuye hacia la derecha. 
+      La electronegatividad y la energía de ionización crecen hacia la derecha y hacia arriba, 
+      mientras que el carácter metálico se intensifica hacia la izquierda y hacia abajo. 
+      Estas tendencias permiten predecir el comportamiento de los elementos.
+    </p>
+
+                </td>
+                <td class="fila3">
+                    <h3>Curiosidades</h3>
+                    <ul>
+                        <li>El francio es tan raro que casi no existe en la naturaleza.</li>
+                        <li>El helio no se solidifica a presión normal.</li>
+                        <li>El oganesón (Og), el último elemento de la tabla, es tan inestable que sus átomos duran
+                            apenas milisegundos antes de desintegrarse.</li>
+                        <li>Uranio (U): energía nuclear.</li>
+                        <li>Lantánidos: usados en imanes, pantallas y energías renovables.</li>
+                    </ul>
+                </td>
+                <td class="fila3">
+                    <h3>Video demostrativo:</h3>
+                    <video width="300" controls>
+                        <source src="TablaPeriodicaMP4.mp4" type="video/mp4">
+                        Tu navegador no soporta la etiqueta de video.
+                    </video>
+
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>
